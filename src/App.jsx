@@ -27,7 +27,14 @@ const data = {
     { title: "Web Basics", items: ["HTML", "CSS"] },
     { title: "Tools", items: ["Git", "GitHub", "VS Code"] },
   ],
-  projects: [
+  projects: [ 
+    {
+      title: "Fresh-Milk-Finder",
+      desc: "A full-stack web app that helps people in a new city find nearby fresh cow and buffalo milk vendors. Features nearby search using your location, an add-vendor form, and vendor reviews.",
+      tags: ["React", "Tailwind", "FastAPI", "PostgreSQL"],
+      github: "https://github.com/Shivapal460/Fresh-Milk-Finder",
+      live: "https://fresh-milk-finder.vercel.app",
+    },
     
   ],
 };
